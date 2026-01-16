@@ -9,3 +9,7 @@
         state: touch
 o
 
+    - name: Set file permissions
+      file:
+        path: /tmp/devops-demo.txt
+        mode: '0644'
